@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hello, Friend
+
+Welcome! My professional work is proprietary, but I am currently building personal projects to showcase some skills I've developed outside of work and as examples of side-projects I've worked on. At the moment, it's a dusty artifact of humbling school projects. <br/>
+
+Currently pursuing AWS Cloud practicioner, fascinated by AI, and finally jumping into containerization. 
+
+
 
 <!--
 **jtekenos/jtekenos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
